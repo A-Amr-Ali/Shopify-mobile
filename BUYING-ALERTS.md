@@ -1,7 +1,7 @@
 # 🛒 Sofie's — Buying Alerts
 
 **Brand launches on official stores that you DON'T stock yet.**
-Auto-generated 2026-12-04 · refreshes automatically every day via the New-In engine.
+Auto-generated 2026-12-05 · refreshes automatically every day via the New-In engine.
 
 > These are new products the brands just launched (read live from their official
 > sites) that aren't in your catalog. Review and decide what to order.
@@ -12,7 +12,7 @@ Auto-generated 2026-12-04 · refreshes automatically every day via the New-In en
 - **Golden Hour Mode Exclusive Gift** — https://summerfridays.com/products/golden-hour-mode-exclusive-gift-2026
 
 ## ✨ Saie
-- **Saie x rocky's matcha Tin** — https://saiehello.com/products/saie-x-rockys-matcha-tin
+- **Dew Blush™ Lady Deluxe** — https://saiehello.com/products/dew-blush-deluxe-5ml-lady
 
 ---
 
