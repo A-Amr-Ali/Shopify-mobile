@@ -1,14 +1,18 @@
 # 🛒 Sofie's — Buying Alerts
 
 **Brand launches on official stores that you DON'T stock yet.**
-Auto-generated 2026-12-15 · refreshes automatically every day via the New-In engine.
+Auto-generated 2026-12-16 · refreshes automatically every day via the New-In engine.
 
 > These are new products the brands just launched (read live from their official
 > sites) that aren't in your catalog. Review and decide what to order.
 
 ---
 
+## ✨ Saie
+- **Blush and Go Kit** — https://saiehello.com/products/the-blush-go-kit
+
 ## ✨ Rare Beauty
+- **Soft Pinch Must-Haves Set** — https://rarebeauty.com/products/soft-pinch-must-haves-set-1
 - **Lola Blankets x Rare Beauty: Pouch & Fragrance Bundle – RARE MAUVE** — https://rarebeauty.com/products/lola-blankets-x-rare-beauty-pouch-fragrance-bundle-rare-mauve
 - **Lola Blankets x Rare Beauty: Pouch & Blush Bundle – WORTH** — https://rarebeauty.com/products/lola-blankets-x-rare-beauty-pouch-blush-bundle-worth
 - **Lola Blankets x Rare Beauty: Pouch & Blush Bundle – HAPPY** — https://rarebeauty.com/products/lola-blankets-x-rare-beauty-pouch-blush-bundle-happy
@@ -19,6 +23,6 @@ Auto-generated 2026-12-15 · refreshes automatically every day via the New-In en
 ---
 
 ### Notes
-- Brands we read live this run: Rhode:0, One/Size:0, Rare Beauty:6, Makeup by Mario:0, Patrick Ta:0, Summer Fridays:0, Saie:0, Glossier:0, Kosas:0.
+- Brands we read live this run: Rhode:0, One/Size:0, Rare Beauty:7, Makeup by Mario:0, Patrick Ta:0, Summer Fridays:0, Saie:1, Glossier:0, Kosas:0.
 - Brands we couldn't read (not on a public platform): Charlotte Tilbury (unsupported platform), NARS (unsupported platform), Laura Mercier (unsupported platform), Hourglass (unsupported platform), Huda Beauty (unsupported platform).
 - The full, always-current list is also in **GitHub → Actions → "Sofie New-In Brand Watch" → latest run → "Run new-in watch" step → 🛒 Buying alerts**.
